@@ -4,7 +4,6 @@ def get_distance_to_letter(cur_pos = 'r', goal_pos = 'r'):
     starting_i = 0
     dist = 1
     checking_i = 0
-    found_dist = False
 
     for i in range(len(sequence)):
         if sequence[i] == cur_pos:
